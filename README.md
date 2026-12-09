@@ -88,12 +88,18 @@ Food ordering app with add-to-cart, quantity controls and live total price calcu
 
 ## 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GangadharDodawad&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GangadharDodawad&theme=tokyonight&hide_border=true" height="165"/>
+  <img alt="GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=GangadharDodawad&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=GangadharDodawad&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GangadharDodawad&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img alt="Most Used Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GangadharDodawad&theme=tokyonight" height="165"/>
+  <img alt="Repos per Language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GangadharDodawad&theme=tokyonight" height="165"/>
+</p>
+
+<p align="center">
+  <img alt="Profile Views" src="https://komarev.com/ghpvc/?username=GangadharDodawad&style=for-the-badge&color=0A66C2"/>
+  <img alt="Followers" src="https://img.shields.io/github/followers/GangadharDodawad?style=for-the-badge&logo=github&color=111827"/>
 </p>
 
 ---
