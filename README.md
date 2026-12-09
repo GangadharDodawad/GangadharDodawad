@@ -22,25 +22,8 @@
 ---
 
 ## 🛠️ Tech Stack
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,python,js,mysql" />
-</p>
-
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,axios" />
-</p>
-
-**Backend & Frameworks**
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
-</p>
-
-**Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,powerbi" />
+<p align="center">
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,react,js,html,css,mysql,python,git,github,idea,vscode&perline=14" />
 </p>
 
 <details>
